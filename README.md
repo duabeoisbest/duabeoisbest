@@ -99,6 +99,16 @@ University project focusing on identifying market phases using Machine Learning.
 - Feature Engineering
 - Market trend analysis
 
+### 🏊‍♂️ Swimming Pool Online-Ticketbooking system
+
+University project focusing on User Interface and simple database 
+
+**Hightlights**
+
+- Containerized deployment with Docker
+- Structurize and Refine with CSS,JS,PHP
+- Team collaboration via GitLab
+
 ---
 
 ## 📚 Currently Learning
@@ -106,7 +116,7 @@ University project focusing on identifying market phases using Machine Learning.
 - Business Intelligence
 - Microsoft Power BI
 - Advanced SQL
-- Azure
+- Azure, Cloud Computing
 - AI Workflow Automation
 - Retrieval-Augmented Generation (RAG)
 
