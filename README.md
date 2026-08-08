@@ -37,7 +37,8 @@ I enjoy building data-driven solutions that automate business workflows and supp
 - Machine Learning
 - LLM Applications
 - Prompt Engineering
-- ChatGPT
+- ChatGPT, Google Gemini
+- GitHubCopilot
 
 ### Microsoft
 
