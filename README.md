@@ -100,6 +100,8 @@ University project focusing on identifying market phases using Machine Learning.
 - Feature Engineering
 - Market trend analysis
 
+---
+
 ### 🏊‍♂️ Swimming Pool Online-Ticketbooking system
 
 University project focusing on User Interface and simple database 
